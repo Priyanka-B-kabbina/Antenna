@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Analytics</title>
+  <link rel="stylesheet" href="analytics.css">
+</head>
+<body>
+  <div class="page-content">
+    <div class="page-header">
+      <h2 class="page-title">Analytics</h2>
+      <p class="page-subtitle">Track your lead generation performance</p>
+    </div>
+
+    <!-- Date Range Filter -->
+    <div class="filter-section">
+      <select id="dateRangeFilter" class="filter-select">
+        <option value="7d" selected>Last 7 days</option>
+        <option value="30d">Last 30 days</option>
+        <option value="90d">Last 90 days</option>
+      </select>
+    </div>
+
+    <!-- Summary Cards -->
+    <div class="summary-cards">
+      <div class="summary-card">
+        <div class="card-icon">📊</div>
+        <div class="card-content">
+          <div class="card-value" id="totalLeadsValue">0</div>
+          <div class="card-label">Total Leads</div>
+        </div>
+      </div>
+
+      <div class="summary-card">
+        <div class="card-icon">🆕</div>
+        <div class="card-content">
+          <div class="card-value" id="newTodayValue">0</div>
+          <div class="card-label">New Today</div>
+        </div>
+      </div>
+
+      <div class="summary-card">
+        <div class="card-icon">✅</div>
+        <div class="card-content">
+          <div class="card-value" id="leadsDoneValue">0</div>
+          <div class="card-label">Leads Done</div>
+        </div>
+      </div>
+
+      <div class="summary-card">
+        <div class="card-icon">📈</div>
+        <div class="card-content">
+          <div class="card-value" id="engagementRateValue">0%</div>
+          <div class="card-label">Engagement Rate</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Platform Breakdown -->
+    <div class="chart-section">
+      <h3 class="section-title">Leads by Platform</h3>
+      <div class="platform-bars">
+        <div class="platform-bar">
+          <div class="bar-header">
+            <span class="bar-label">🔴 Reddit</span>
+            <span class="bar-value" id="redditCount">0</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill reddit" id="redditBar" style="width: 0%"></div>
+          </div>
+        </div>
+
+        <div class="platform-bar">
+          <div class="bar-header">
+            <span class="bar-label">🐦 Twitter</span>
+            <span class="bar-value" id="twitterCount">0</span>
+          </div>
+          <div class="bar-track">
+            <div class="bar-fill twitter" id="twitterBar" style="width: 0%"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Status Distribution -->
+    <div class="chart-section">
+      <h3 class="section-title">Status Distribution</h3>
+      <div class="status-breakdown">
+        <div class="status-item">
+          <div class="status-dot new"></div>
+          <span class="status-label">New</span>
+          <span class="status-count" id="statusNewCount">0</span>
+        </div>
+        <div class="status-item">
+          <div class="status-dot done"></div>
+          <span class="status-label">Done</span>
+          <span class="status-count" id="statusDoneCount">0</span>
+        </div>
+        <div class="status-item">
+          <div class="status-dot not-done"></div>
+          <span class="status-label">Not Relevant</span>
+          <span class="status-count" id="statusNotDoneCount">0</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Top Keywords -->
+    <div class="chart-section">
+      <h3 class="section-title">Top Performing Keywords</h3>
+      <div id="keywordsList" class="keywords-table">
+        <!-- Keywords will be rendered here -->
+      </div>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading analytics...</p>
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <div class="empty-icon">📊</div>
+      <h3 class="empty-title">No data yet</h3>
+      <p class="empty-text">Start tracking keywords to see your analytics</p>
+    </div>
+  </div>
+
+  <script type="module" src="analytics.js"></script>
+</body>
+</html>

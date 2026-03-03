@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Antenna</title>
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Header -->
+    <header class="header">
+      <div class="header-content">
+        <h1 class="header-title">Antenna</h1>
+        <div class="header-subtitle">Always tuned to your community</div>
+      </div>
+    </header>
+
+    <!-- Quick Stats Summary -->
+    <div class="stats-summary">
+      <div class="stat-card">
+        <div class="stat-value" id="totalLeadsCount">0</div>
+        <div class="stat-label">Total Leads</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="newTodayCount">0</div>
+        <div class="stat-label">New Today</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-value" id="pendingCount">0</div>
+        <div class="stat-label">Pending</div>
+      </div>
+    </div>
+
+    <!-- Tab Navigation -->
+    <nav class="tabs">
+      <button class="tab-btn active" data-page="keywords">
+        <span class="tab-icon">⚙️</span>
+        <span class="tab-label">Keywords</span>
+      </button>
+      <button class="tab-btn" data-page="dashboard">
+        <span class="tab-icon">📊</span>
+        <span class="tab-label">Dashboard</span>
+        <span class="badge" id="dashboardBadge"></span>
+      </button>
+      <button class="tab-btn" data-page="analytics">
+        <span class="tab-icon">📈</span>
+        <span class="tab-label">Analytics</span>
+      </button>
+    </nav>
+
+    <!-- Page Container -->
+    <div class="page-container">
+      <iframe id="pageFrame" class="page-frame"></iframe>
+    </div>
+  </div>
+
+  <script type="module" src="sidepanel.js"></script>
+</body>
+</html>

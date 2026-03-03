@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Keywords Configuration</title>
+  <link rel="stylesheet" href="keywords.css">
+</head>
+<body>
+  <div class="page-content">
+    <div class="page-header">
+      <h2 class="page-title">Configure Keywords</h2>
+      <p class="page-subtitle">Set up what you want to track</p>
+    </div>
+
+    <form id="configForm">
+      <!-- Keyword Manager -->
+      <div class="form-section">
+        <label class="section-label">Keywords to Track</label>
+        <p class="section-help">Add keywords related to customer pain points</p>
+
+        <div class="keyword-input-group">
+          <input
+            type="text"
+            id="keywordInput"
+            placeholder="e.g., order problem, company ghosted"
+            maxlength="100"
+          />
+          <button type="button" id="addKeywordBtn" class="btn btn-primary">
+            Add
+          </button>
+        </div>
+
+        <div id="keywordsList" class="keywords-list">
+          <!-- Keywords will be added here dynamically -->
+        </div>
+      </div>
+
+      <!-- Market Selection -->
+      <div class="form-section">
+        <label class="section-label" for="marketSelect">Target Market</label>
+        <select id="marketSelect" required>
+          <option value="">Select a market</option>
+          <option value="B2B">B2B</option>
+          <option value="B2C">B2C</option>
+          <option value="E-commerce">E-commerce</option>
+          <option value="SaaS">SaaS</option>
+          <option value="FinTech">FinTech</option>
+          <option value="HealthTech">HealthTech</option>
+          <option value="EdTech">EdTech</option>
+          <option value="Custom">Custom</option>
+        </select>
+      </div>
+
+      <!-- Country Selection -->
+      <div class="form-section">
+        <label class="section-label" for="countrySelect">Target Country</label>
+        <select id="countrySelect" required>
+          <option value="">Select a country</option>
+          <option value="India">India</option>
+        </select>
+      </div>
+
+      <!-- Platform Selection -->
+      <div class="form-section">
+        <label class="section-label">Platforms</label>
+        <div class="platform-toggles">
+          <label class="toggle-option">
+            <input type="checkbox" id="redditToggle" value="reddit" />
+            <span class="toggle-label">
+              <span class="platform-icon">🔴</span>
+              Reddit
+            </span>
+          </label>
+          <label class="toggle-option">
+            <input type="checkbox" id="twitterToggle" value="twitter" />
+            <span class="toggle-label">
+              <span class="platform-icon">🐦</span>
+              Twitter
+            </span>
+          </label>
+        </div>
+      </div>
+
+      <!-- Advanced Options (Collapsible) -->
+      <div class="form-section">
+        <button type="button" class="collapsible-toggle" id="advancedToggle">
+          <span class="toggle-text">Advanced Options</span>
+          <span class="toggle-arrow">▼</span>
+        </button>
+
+        <div id="advancedOptions" class="collapsible-content">
+          <!-- Scan Frequency -->
+          <div class="form-group">
+            <label class="section-label" for="scanFrequency">Scan Frequency</label>
+            <select id="scanFrequency">
+              <option value="realtime">Real-time</option>
+              <option value="hourly" selected>Hourly</option>
+              <option value="daily">Daily</option>
+            </select>
+          </div>
+
+          <!-- Max Posts -->
+          <div class="form-group">
+            <label class="section-label" for="maxPosts">Maximum Posts per Scan</label>
+            <input type="number" id="maxPosts" value="50" min="10" max="200" />
+          </div>
+
+          <!-- Date Range -->
+          <div class="form-group">
+            <label class="section-label" for="dateRange">Date Range</label>
+            <select id="dateRange">
+              <option value="24h" selected>Last 24 hours</option>
+              <option value="7d">Last week</option>
+              <option value="30d">Last month</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Submit Button -->
+      <div class="form-actions">
+        <button type="submit" class="btn btn-primary btn-large">
+          Save Configuration
+        </button>
+      </div>
+
+      <!-- Status Message -->
+      <div id="statusMessage" class="status-message"></div>
+    </form>
+  </div>
+
+  <script type="module" src="keywords.js"></script>
+</body>
+</html>

@@ -1,0 +1,300 @@
+/* Keywords Page Styles */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: #F8F9FA;
+  color: #333333;
+}
+
+.page-content {
+  padding: 16px;
+  max-height: 100vh;
+  overflow-y: auto;
+}
+
+.page-header {
+  margin-bottom: 20px;
+}
+
+.page-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin: 0 0 4px 0;
+  color: #333;
+}
+
+.page-subtitle {
+  font-size: 12px;
+  color: #666;
+  margin: 0;
+}
+
+/* Form Sections */
+.form-section {
+  background: white;
+  border-radius: 8px;
+  padding: 16px;
+  margin-bottom: 12px;
+  border: 1px solid #E0E0E0;
+}
+
+.section-label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.section-help {
+  font-size: 11px;
+  color: #666;
+  margin: -4px 0 12px 0;
+}
+
+/* Keyword Input Group */
+.keyword-input-group {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.keyword-input-group input {
+  flex: 1;
+}
+
+.keyword-input-group .btn {
+  padding: 10px 20px;
+  white-space: nowrap;
+}
+
+/* Keywords List */
+.keywords-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 40px;
+  padding: 8px;
+  border: 1px dashed #E0E0E0;
+  border-radius: 4px;
+}
+
+.keywords-list:empty::after {
+  content: 'No keywords added yet';
+  color: #999;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.keyword-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: #4A90E2;
+  color: white;
+  border-radius: 16px;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.keyword-tag .remove-btn {
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  font-size: 14px;
+  padding: 0;
+  width: 16px;
+  height: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.keyword-tag .remove-btn:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+/* Platform Toggles */
+.platform-toggles {
+  display: flex;
+  gap: 12px;
+}
+
+.toggle-option {
+  flex: 1;
+  display: block;
+  cursor: pointer;
+}
+
+.toggle-option input[type="checkbox"] {
+  display: none;
+}
+
+.toggle-label {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px 16px;
+  border: 2px solid #E0E0E0;
+  border-radius: 6px;
+  background: white;
+  transition: all 0.2s ease;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.toggle-option input[type="checkbox"]:checked + .toggle-label {
+  border-color: #4A90E2;
+  background: #E8F2FC;
+  color: #4A90E2;
+}
+
+.platform-icon {
+  font-size: 18px;
+}
+
+/* Collapsible Advanced Options */
+.collapsible-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  font-size: 13px;
+  font-weight: 600;
+  color: #4A90E2;
+  margin-bottom: 12px;
+}
+
+.collapsible-toggle:hover {
+  color: #357ABD;
+}
+
+.toggle-arrow {
+  transition: transform 0.2s ease;
+}
+
+.collapsible-toggle.active .toggle-arrow {
+  transform: rotate(180deg);
+}
+
+.collapsible-content {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+}
+
+.collapsible-content.open {
+  max-height: 500px;
+}
+
+/* Form Group */
+.form-group {
+  margin-bottom: 12px;
+}
+
+.form-group:last-child {
+  margin-bottom: 0;
+}
+
+/* Form Actions */
+.form-actions {
+  margin-top: 16px;
+}
+
+.btn-large {
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 15px;
+}
+
+/* Status Message */
+.status-message {
+  margin-top: 12px;
+  padding: 10px 12px;
+  border-radius: 4px;
+  font-size: 13px;
+  text-align: center;
+  display: none;
+}
+
+.status-message.success {
+  background: #E7F9ED;
+  color: #2F7D3B;
+  border: 1px solid #7ED321;
+  display: block;
+}
+
+.status-message.error {
+  background: #FFE8EA;
+  color: #A00217;
+  border: 1px solid #D0021B;
+  display: block;
+}
+
+/* Common Button Styles */
+.btn {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease;
+}
+
+.btn-primary {
+  background-color: #4A90E2;
+  color: white;
+}
+
+.btn-primary:hover {
+  background-color: #357ABD;
+}
+
+.btn-primary:active {
+  background-color: #2868A8;
+}
+
+/* Input Styles */
+input, select {
+  padding: 10px 12px;
+  border: 1px solid #E0E0E0;
+  border-radius: 4px;
+  font-size: 14px;
+  font-family: inherit;
+  width: 100%;
+  transition: border-color 0.2s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #4A90E2;
+}
+
+/* Scrollbar Styles */
+.page-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.page-content::-webkit-scrollbar-track {
+  background: #F8F9FA;
+}
+
+.page-content::-webkit-scrollbar-thumb {
+  background: #CCC;
+  border-radius: 3px;
+}
+
+.page-content::-webkit-scrollbar-thumb:hover {
+  background: #999;
+}

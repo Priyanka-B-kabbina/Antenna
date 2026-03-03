@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leads Dashboard</title>
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+  <div class="page-content">
+    <div class="page-header">
+      <h2 class="page-title">Leads Dashboard</h2>
+      <p class="page-subtitle">Engage with potential customers</p>
+    </div>
+
+    <!-- Filter Bar -->
+    <div class="filter-bar">
+      <div class="filter-group">
+        <select id="platformFilter" class="filter-select">
+          <option value="all">All Platforms</option>
+          <option value="reddit">Reddit</option>
+          <option value="twitter">Twitter</option>
+        </select>
+      </div>
+
+      <div class="filter-group">
+        <select id="statusFilter" class="filter-select">
+          <option value="all">All Status</option>
+          <option value="new">New</option>
+          <option value="done">Done</option>
+          <option value="not_done">Not Relevant</option>
+        </select>
+      </div>
+
+      <div class="filter-group search-group">
+        <input
+          type="text"
+          id="searchInput"
+          class="search-input"
+          placeholder="Search..."
+        />
+      </div>
+    </div>
+
+    <!-- Leads List -->
+    <div id="leadsList" class="leads-list">
+      <!-- Leads will be rendered here dynamically -->
+    </div>
+
+    <!-- Empty State -->
+    <div id="emptyState" class="empty-state" style="display: none;">
+      <div class="empty-icon">📭</div>
+      <h3 class="empty-title">No leads found</h3>
+      <p class="empty-text">Configure your keywords to start finding potential customers</p>
+      <button id="goToKeywordsBtn" class="btn btn-primary">
+        Configure Keywords
+      </button>
+    </div>
+
+    <!-- Load More Button -->
+    <div id="loadMoreContainer" class="load-more-container" style="display: none;">
+      <button id="loadMoreBtn" class="btn btn-secondary">
+        Load More
+      </button>
+    </div>
+
+    <!-- Loading Indicator -->
+    <div id="loadingIndicator" class="loading-indicator" style="display: none;">
+      <div class="spinner"></div>
+      <p>Loading leads...</p>
+    </div>
+  </div>
+
+  <script type="module" src="dashboard.js"></script>
+</body>
+</html>
